@@ -44,6 +44,7 @@ public class MainController {
 		return mav;
 	}
 	
-	
+	@RequestMapping("testPage")
+	public void testPage() {}
 	
 }
